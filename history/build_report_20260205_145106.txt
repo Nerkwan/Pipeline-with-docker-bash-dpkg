@@ -1,4 +1,0 @@
-Run ID: 20260205_145106
-Revision: local_20260205_145106
-Build type: debug
-Coverage: -

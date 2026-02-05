@@ -1,4 +1,0 @@
-Run ID: 20260204_193230
-Revision: 
-Build type: release
-Coverage: -
