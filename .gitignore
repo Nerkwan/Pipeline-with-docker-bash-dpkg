@@ -2,3 +2,4 @@ build_type.py
 history/
 nginx/
 ccache/
+artifacts/deb/*
