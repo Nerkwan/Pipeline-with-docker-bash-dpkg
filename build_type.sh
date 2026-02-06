@@ -10,7 +10,7 @@ REVISION=local_${RUN_ID}
 run_cmd(){ 
     eval $1
     }
-
+#выбор типа сборки в зависимости от переданного параметра при запуске ./build.sh
 case "$BUILD_TYPE" in
     "release")
         run_cmd "script/release.sh";;
@@ -23,13 +23,13 @@ case "$BUILD_TYPE" in
         exit 1;;
 esac
 
-# Проверяем значение покрытия, если тип сборки - coverage
+# проверка значения покрытия, если тип сборки - coverage
 COVERAGE_VALUE="-"
 if [ "$BUILD_TYPE" == "coverage" ]; then
-    COVERAGE_VALUE=$(python3 script/coverage_check.py)
+    COVERAGE_VALUE=$(python3 script/coverage_compare.py)
 fi
 
-# запись отчёта в файл
+# запись отчёта в файл в history/
 {
     echo "Run ID: $RUN_ID"
     echo "Revision: $REVISION"
