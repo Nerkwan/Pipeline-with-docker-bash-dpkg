@@ -22,7 +22,7 @@ case "$BUILD_TYPE" in
         echo "Unknown build type"
         exit 1;;
 esac
-
+echo "123"
 # проверка значения покрытия, если тип сборки - coverage
 COVERAGE_VALUE="-"
 if [ "$BUILD_TYPE" == "coverage" ]; then
